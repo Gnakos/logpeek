@@ -1,0 +1,16 @@
+[package]
+name = "logpeek"
+version = "0.4.2"
+edition = "2021"
+description = "Summarise nginx and Apache access logs: status codes, top paths, bots, traffic by hour"
+license = "MIT"
+readme = "README.md"
+keywords = ["nginx", "apache", "logs", "cli", "analytics"]
+categories = ["command-line-utilities"]
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true
